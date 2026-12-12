@@ -1,44 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kayelviezhi Muniandy | SCST1133 E-Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
-  </header>
 
-  <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
-    </section>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home"><b>KM</b> Kayelviezhi Muniandy</a>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#journey">Learning Journey</a></li>
+      <li><a href="#work">Selected Work</a></li>
+      <li><a href="#reflections">Reflections</a></li>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#sources">Sources</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="mode" id="mode" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+  </div>
+</nav>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
+<header class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <small>SCST1133 E-Portfolio, Universiti Teknologi Malaysia</small>
+      <h1>Hi, I'm Kayelviezhi. I turn raw data into information people can use.</h1>
+      <p class="lead">First-year Data Engineering student at UTM. I am learning to build the systems behind data: how it is collected, stored, cleaned and delivered.</p>
+      <div class="btns">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn ghost" href="#about">About me</a>
+      </div>
+    </div>
+    <div class="photo"><div>KM<img src="photo.jpg" alt="Portrait of Kayelviezhi Muniandy" onerror="this.remove()"></div></div>
+  </div>
+  <div class="pipe">
+    <div class="wrap">
+      <ol>
+        <li><strong>Ingest</strong>Collect data from sources</li>
+        <li><strong>Store</strong>Keep it organised and safe</li>
+        <li><strong>Transform</strong>Clean and reshape it</li>
+        <li><strong>Serve</strong>Share useful insights</li>
+      </ol>
+    </div>
+  </div>
+</header>
+
+<section class="block" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>Professional profile</h2>
+      <p>[Write 3 to 4 sentences about yourself: why you chose Data Engineering, what you enjoy, and the kind of data engineer you want to become.]</p>
+      <ul class="chips">
+        <li>C++</li><li>Python</li><li>SQL</li><li>Git and GitHub</li><li>HTML and CSS</li>
+      </ul>
+    </div>
+    <div class="edu">
+      <p><strong>Bachelor of Computer Science (Data Engineering) with Honours</strong><span>Universiti Teknologi Malaysia, Year 1</span></p>
+      <p><strong>[Previous school or matriculation]</strong><span>[Years]</span></p>
+    </div>
+  </div>
+  <div class="wrap tools">
+    <h2>Toolkit</h2>
+    <div class="grid">
+      <div><h3>Languages</h3><p>What I write code and queries in.</p><ul class="chips"><li>C++</li><li>Python</li><li>SQL</li><li>HTML and CSS</li></ul></div>
+      <div><h3>Data skills</h3><p>How I work with data.</p><ul class="chips"><li>[e.g. Data cleaning]</li><li>[e.g. Database design]</li></ul></div>
+      <div><h3>Workflow</h3><p>How I build and share my work.</p><ul class="chips"><li>Git and GitHub</li><li>GitHub Pages</li><li>VS Code</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="journey">
+  <div class="wrap">
+    <h2>My learning journey</h2>
+    <p class="intro">What I learned in SCST1133, in the order I learned it, and where I tried it myself.</p>
+    <ol class="steps">
+      <li><div><h3>[Topic 1: e.g. Introduction to Data Engineering]</h3><p>[What you learned in your own words.]</p><p class="own"><strong>My example:</strong> [A real-life example or a small thing you tried.]</p></div></li>
+      <li><div><h3>[Topic 2: e.g. Data storage and databases]</h3><p>[What you learned in your own words.]</p><p class="own"><strong>My example:</strong> [Your own example or case study.]</p></div></li>
+      <li><div><h3>[Topic 3: e.g. Data lifecycle and pipelines]</h3><p>[What you learned in your own words.]</p><p class="own"><strong>My example:</strong> [Your own example or case study.]</p></div></li>
+      <li><div><h3>[Topic 4: e.g. Ethics, privacy and industry]</h3><p>[What you learned in your own words.]</p><p class="own"><strong>My example:</strong> [Your own example or case study.]</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="intro">Each piece of work comes with a short reflection. Open a reflection to read it.</p>
+    <div class="work">
+
+      <article class="piece">
+        <header><h3>Student Academic Performance Assistant System (C++)</h3><span class="tag">Group assignment</span></header>
+        <p>[One or two sentences: what the system does and which part you built.]</p>
+        <details><summary>What I contributed</summary><p>[Your part of the work.]</p></details>
+        <details><summary>What I learned</summary><p>[Skills and ideas you gained.]</p></details>
+        <details><summary>Challenge and next step</summary><p>[A problem you faced, how you solved it, and what you would improve.]</p></details>
+        <div class="links"><a href="#">View on GitHub</a></div>
       </article>
-    </section>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
-    </section>
-  </main>
+      <article class="piece">
+        <header><h3>[Assignment or project title]</h3><span class="tag">[CLO1 / CLO2 / CLO3]</span></header>
+        <p>[Short description of the work.]</p>
+        <details><summary>What I contributed</summary><p>[Your part of the work.]</p></details>
+        <details><summary>What I learned</summary><p>[Skills and ideas you gained.]</p></details>
+        <details><summary>Challenge and next step</summary><p>[A problem you faced and what you would improve.]</p></details>
+        <div class="links"><a href="#">Open report</a></div>
+      </article>
 
-  <footer><p>© 2026 Your Name</p></footer>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="reflections">
+  <div class="wrap">
+    <h2>Reflections</h2>
+    <p class="intro">Looking back honestly at the course so far.</p>
+    <div class="refl">
+      <div><h3>What went well</h3><p>[Something you are proud of, with a specific example.]</p></div>
+      <div><h3>What was hard</h3><p>[A real difficulty and how you handled it.]</p></div>
+      <div><h3>What I will improve</h3><p>[One or two clear actions for next semester.]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="summary">
+  <div class="wrap">
+    <h2>Summary</h2>
+    <p class="intro">[Write a short wrap-up: how your view of data engineering changed, which skills you gained, and your next goals, such as cloud tools or larger projects.]</p>
+  </div>
+</section>
+
+<section class="block alt" id="sources">
+  <div class="wrap">
+    <h2>Sources and acknowledgements</h2>
+    <ul class="list">
+      <li>[Reference 1 in the format your lecturer requires]</li>
+      <li>[Reference 2]</li>
+      <li>Fonts: Sora and DM Sans from Google Fonts.</li>
+      <li>[AI tool disclosure: name each tool you used and what you used it for.]</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div class="wrap">
+    <h2>Let's connect</h2>
+    <p class="intro">Happy to talk about data engineering, group projects or study tips.</p>
+    <div class="btns">
+      <a class="btn primary" href="#">LinkedIn</a>
+      <a class="btn outline" href="https://github.com/kvzhi">GitHub</a>
+      <button class="btn outline" id="copy" type="button" data-email="[your email]">Copy email</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">&copy; 2026 Kayelviezhi Muniandy, UTM Faculty of Computing, SCST1133 E-Portfolio</div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('mode'),saved=null;
+  try{saved=localStorage.getItem('theme')}catch(e){}
+  var dark=saved?saved==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+  function apply(){root.setAttribute('data-theme',dark?'dark':'light');btn.textContent=dark?'Light mode':'Dark mode'}
+  apply();
+  btn.addEventListener('click',function(){dark=!dark;apply();try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){}});
+  var copy=document.getElementById('copy');
+  copy.addEventListener('click',function(){
+    navigator.clipboard.writeText(copy.dataset.email).then(function(){copy.textContent='Email copied'});
+  });
+})();
+</script>
 </body>
 </html>
